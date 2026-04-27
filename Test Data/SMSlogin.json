@@ -1,0 +1,20 @@
+{
+    "url1": "http://49.249.28.218:8081/AppServer/Student_Management_System/view/login.php",
+    "email" : "admin@gmail.com",
+    "password" : "12345",
+    "index_number" : "10" ,
+    "full_nmae" : "Sree Leela",
+    "initial" : "heroin",
+    "address" : "hyderabad",
+    "email1" : "sreeleela@gmail.com",
+    "phone" : "123-345-7890",
+    "dob"  : "09/02/1997",
+    "parent_name" : " srinu ",
+    "initial2" : "peduru",
+    "Address"  : "Banjara Hills",
+    "email2"  : "srinu@gmail.com",
+    "phone2" : "3452347860",
+    "dob1"  : "09/07/1999",
+    "photo1" : "C:/Users/91833/OneDrive/Desktop/abcde.jpg",
+    "photo2"  : "C:/Users/91833/OneDrive/Desktop/Parent.png"
+}

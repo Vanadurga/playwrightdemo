@@ -1,0 +1,16 @@
+{"valid":[
+{ "url" : "https://practicetestautomation.com/practice-test-login/",
+    "user" : "student",
+    "password" : "Password123" },
+
+{   "url" : "https://practicetestautomation.com/practice-test-login/",
+    "user" : "student",
+    "password" : "Password123"}],
+"invalid" : [
+    {"url" : "https://practicetestautomation.com/practice-test-login/",
+"user" : "student1",
+"password" : "Passwor123"},
+
+{"url" : "https://practicetestautomation.com/practice-test-login/",
+"user" : "student12",
+"password" : "Passwor123"}]}
